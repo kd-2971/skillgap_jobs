@@ -1,0 +1,42 @@
+{
+ "partition_pruning": {
+  "full": {
+   "files_total": 36,
+   "files_scanned": 36
+  },
+  "pruned": {
+   "files_total": 36,
+   "files_scanned": 1
+  },
+  "ms_full": 686.0055923461914,
+  "ms_pruned": 15.339136123657227
+ },
+ "eval": {
+  "Substring baseline": {
+   "P@5": 0.9500000000000001,
+   "P@10": 0.9444444444444444,
+   "P@20": 0.9513888888888888,
+   "MAP": 0.33195066937038364
+  },
+  "BM25": {
+   "P@5": 1.0,
+   "P@10": 1.0,
+   "P@20": 1.0,
+   "MAP": 0.5837582788551323
+  },
+  "BM25 + synonyms": {
+   "P@5": 0.9722222222222222,
+   "P@10": 0.9722222222222222,
+   "P@20": 0.9847222222222223,
+   "MAP": 0.9320691631614797
+  }
+ },
+ "streaming": {
+  "backend": "local-spool (Kafka broker nahi mila)",
+  "ingested": 201,
+  "found_before": false,
+  "found_after": true,
+  "ingest_seconds": 0.17423748970031738,
+  "full_rebuild_seconds": 0.8102009296417236
+ }
+}

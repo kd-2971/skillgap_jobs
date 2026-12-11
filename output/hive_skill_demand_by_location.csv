@@ -1,0 +1,748 @@
+location,skill,demand
+Bengaluru,java,393
+Bengaluru,docker,352
+Bengaluru,flutter,55
+Bengaluru,firebase,56
+Bengaluru,javascript,386
+Bengaluru,swift,56
+Bengaluru,node.js,203
+Bengaluru,excel,201
+Bengaluru,tableau,85
+Bengaluru,spark,324
+Bengaluru,etl,224
+Bengaluru,airflow,87
+Bengaluru,aws,280
+Bengaluru,data visualization,84
+Bengaluru,scikit-learn,98
+Hyderabad,react,272
+Hyderabad,git,907
+Hyderabad,mongodb,134
+Hyderabad,python,554
+Hyderabad,html,144
+Hyderabad,communication,361
+Hyderabad,android,84
+Hyderabad,jetpack compose,49
+Hyderabad,postgresql,148
+Delhi-NCR,git,863
+Delhi-NCR,java,250
+Delhi-NCR,docker,262
+Delhi-NCR,microservices,68
+Delhi-NCR,javascript,261
+Delhi-NCR,typescript,111
+Delhi-NCR,express,64
+Delhi-NCR,flutter,32
+Delhi-NCR,webpack,57
+Delhi-NCR,figma,56
+Pune,react,244
+Pune,agile,304
+Pune,sql,779
+Pune,java,209
+Pune,kotlin,83
+Pune,kubernetes,165
+Pune,webpack,68
+Pune,responsive design,65
+Hyderabad,aws,196
+Hyderabad,data warehousing,59
+Hyderabad,excel,143
+Hyderabad,deep learning,78
+Hyderabad,airflow,52
+Remote,git,692
+Remote,rest api,241
+Remote,kotlin,66
+Remote,microservices,61
+Remote,html,113
+Remote,redis,45
+Delhi-NCR,statistics,268
+Delhi-NCR,parquet,64
+Delhi-NCR,mapreduce,53
+Delhi-NCR,feature engineering,57
+Delhi-NCR,kafka,63
+Mumbai,python,404
+Mumbai,sql,607
+Mumbai,microservices,51
+Mumbai,javascript,170
+Mumbai,css,89
+Mumbai,redux,39
+Mumbai,agile,266
+Mumbai,kubernetes,151
+Mumbai,android,74
+Mumbai,sqlite,30
+Pune,machine learning,142
+Pune,airflow,48
+Pune,excel,120
+Pune,hive,49
+Pune,aws,144
+Chennai,react,182
+Chennai,sql,553
+Chennai,mongodb,89
+Chennai,html,86
+Chennai,kotlin,56
+Chennai,sqlite,27
+Chennai,flutter,25
+Chennai,redis,40
+Remote,nlp,53
+Remote,excel,88
+Remote,airflow,41
+Remote,data warehousing,47
+Mumbai,spark,155
+Mumbai,hive,55
+Mumbai,mapreduce,57
+Mumbai,pandas,101
+Mumbai,tensorflow,49
+Mumbai,dashboards,36
+Bengaluru,replication,48
+Bengaluru,shell scripting,46
+Bengaluru,ci/cd,182
+Bengaluru,jenkins,165
+Chennai,hadoop,98
+Chennai,etl,100
+Chennai,mapreduce,47
+Chennai,data warehousing,39
+Chennai,excel,84
+Chennai,statistics,168
+Chennai,tableau,38
+Chennai,data visualization,39
+Chennai,dashboards,39
+Chennai,scikit-learn,35
+Chennai,pytorch,44
+Chennai,hive,38
+Chennai,nlp,34
+Bengaluru,incident response,102
+Bengaluru,test automation,180
+Bengaluru,postman,75
+Bengaluru,pytest,83
+Hyderabad,ci/cd,141
+Hyderabad,backup and recovery,84
+Hyderabad,shell scripting,39
+Delhi-NCR,linux,217
+Delhi-NCR,jenkins,90
+Delhi-NCR,terraform,51
+Delhi-NCR,query optimization,33
+Bengaluru,android,129
+Bengaluru,html,186
+Bengaluru,agile,545
+Bengaluru,react,376
+Bengaluru,jetpack compose,55
+Bengaluru,dashboards,92
+Bengaluru,machine learning,210
+Bengaluru,pytorch,101
+Bengaluru,deep learning,97
+Bengaluru,tensorflow,79
+Bengaluru,parquet,87
+Bengaluru,mapreduce,86
+Hyderabad,node.js,131
+Hyderabad,problem solving,335
+Hyderabad,css,134
+Hyderabad,typescript,133
+Hyderabad,rest api,327
+Hyderabad,flutter,36
+Delhi-NCR,rest api,306
+Delhi-NCR,sql,869
+Delhi-NCR,css,130
+Delhi-NCR,agile,358
+Delhi-NCR,node.js,129
+Delhi-NCR,kotlin,88
+Delhi-NCR,jetpack compose,43
+Delhi-NCR,sqlite,40
+Delhi-NCR,problem solving,352
+Delhi-NCR,swift,42
+Delhi-NCR,django,65
+Delhi-NCR,firebase,40
+Pune,node.js,121
+Pune,python,460
+Pune,rest api,277
+Pune,typescript,120
+Pune,swift,40
+Pune,html,133
+Pune,figma,52
+Pune,redis,70
+Pune,microservices,56
+Hyderabad,power bi,136
+Hyderabad,statistics,301
+Hyderabad,data visualization,62
+Hyderabad,dashboards,63
+Hyderabad,pytorch,80
+Hyderabad,etl,141
+Hyderabad,kafka,60
+Hyderabad,tensorflow,57
+Remote,javascript,215
+Remote,sql,669
+Remote,express,49
+Remote,java,204
+Remote,jetpack compose,27
+Remote,communication,270
+Remote,css,109
+Remote,typescript,89
+Remote,webpack,48
+Remote,mongodb,103
+Remote,docker,189
+Remote,swift,20
+Remote,responsive design,51
+Delhi-NCR,scikit-learn,62
+Delhi-NCR,tensorflow,60
+Delhi-NCR,pytorch,62
+Delhi-NCR,power bi,130
+Delhi-NCR,data visualization,55
+Delhi-NCR,spark,188
+Delhi-NCR,data warehousing,43
+Mumbai,git,640
+Mumbai,docker,168
+Mumbai,postgresql,125
+Mumbai,problem solving,243
+Mumbai,node.js,82
+Mumbai,kotlin,79
+Mumbai,jetpack compose,24
+Mumbai,swift,28
+Mumbai,express,34
+Mumbai,firebase,34
+Pune,statistics,262
+Pune,pandas,137
+Pune,nlp,63
+Pune,feature engineering,60
+Pune,parquet,45
+Pune,data visualization,55
+Pune,tableau,50
+Pune,dashboards,54
+Chennai,node.js,102
+Chennai,communication,265
+Chennai,rest api,188
+Chennai,problem solving,195
+Chennai,css,79
+Chennai,typescript,67
+Chennai,android,53
+Chennai,jetpack compose,26
+Chennai,django,38
+Remote,tensorflow,40
+Remote,deep learning,51
+Remote,power bi,88
+Remote,data visualization,43
+Remote,spark,158
+Remote,parquet,43
+Remote,hadoop,100
+Remote,kafka,40
+Remote,mapreduce,40
+Mumbai,airflow,49
+Mumbai,aws,140
+Mumbai,etl,109
+Mumbai,statistics,180
+Mumbai,machine learning,94
+Mumbai,pytorch,39
+Bengaluru,backup and recovery,110
+Bengaluru,bash,78
+Bengaluru,query optimization,44
+Chennai,spark,138
+Chennai,power bi,83
+Chennai,machine learning,86
+Chennai,kafka,39
+Chennai,parquet,47
+Bengaluru,network security,103
+Bengaluru,penetration testing,42
+Bengaluru,owasp,53
+Bengaluru,selenium,183
+Bengaluru,api testing,78
+Hyderabad,jenkins,94
+Hyderabad,ansible,60
+Hyderabad,performance tuning,78
+Hyderabad,replication,23
+Delhi-NCR,replication,34
+Delhi-NCR,mysql,29
+Bengaluru,sql,1344
+Bengaluru,git,1281
+Bengaluru,redis,93
+Bengaluru,kubernetes,275
+Bengaluru,problem solving,484
+Bengaluru,communication,525
+Bengaluru,css,185
+Bengaluru,postgresql,199
+Bengaluru,figma,90
+Bengaluru,sqlite,64
+Bengaluru,hadoop,222
+Bengaluru,hive,98
+Bengaluru,data warehousing,98
+Hyderabad,javascript,271
+Hyderabad,docker,283
+Hyderabad,microservices,65
+Hyderabad,express,46
+Hyderabad,agile,399
+Hyderabad,kotlin,94
+Hyderabad,java,274
+Hyderabad,responsive design,57
+Hyderabad,redux,58
+Hyderabad,webpack,60
+Hyderabad,redis,71
+Hyderabad,kubernetes,217
+Hyderabad,django,75
+Hyderabad,firebase,35
+Delhi-NCR,responsive design,56
+Delhi-NCR,redis,61
+Delhi-NCR,kubernetes,194
+Delhi-NCR,communication,330
+Pune,git,777
+Pune,mongodb,108
+Pune,express,60
+Pune,communication,312
+Pune,docker,207
+Pune,sqlite,34
+Pune,problem solving,298
+Pune,jetpack compose,40
+Pune,flutter,49
+Pune,firebase,43
+Hyderabad,parquet,62
+Hyderabad,nlp,80
+Hyderabad,feature engineering,64
+Remote,problem solving,258
+Delhi-NCR,machine learning,135
+Delhi-NCR,nlp,61
+Delhi-NCR,hadoop,136
+Delhi-NCR,etl,132
+Delhi-NCR,dashboards,67
+Delhi-NCR,aws,178
+Mumbai,django,51
+Mumbai,html,84
+Mumbai,react,172
+Mumbai,figma,39
+Mumbai,responsive design,43
+Mumbai,communication,269
+Mumbai,java,202
+Mumbai,webpack,36
+Mumbai,flutter,40
+Pune,scikit-learn,53
+Pune,tensorflow,63
+Pune,deep learning,61
+Pune,hadoop,105
+Pune,mapreduce,47
+Pune,pytorch,59
+Chennai,git,564
+Chennai,express,43
+Chennai,docker,145
+Chennai,figma,35
+Chennai,redux,43
+Chennai,python,339
+Chennai,kubernetes,103
+Chennai,firebase,21
+Chennai,postgresql,85
+Chennai,swift,26
+Remote,machine learning,109
+Remote,pandas,114
+Remote,pytorch,52
+Remote,etl,98
+Remote,dashboards,41
+Remote,feature engineering,48
+Mumbai,excel,85
+Mumbai,power bi,79
+Mumbai,data visualization,44
+Mumbai,scikit-learn,33
+Mumbai,kafka,60
+Mumbai,feature engineering,38
+Bengaluru,linux,326
+Bengaluru,mysql,46
+Bengaluru,ansible,99
+Chennai,airflow,44
+Chennai,feature engineering,30
+Chennai,tensorflow,40
+Chennai,deep learning,38
+Bengaluru,siem,102
+Bengaluru,cypress,72
+Bengaluru,vulnerability assessment,48
+Bengaluru,firewalls,35
+Hyderabad,linux,262
+Hyderabad,terraform,60
+Hyderabad,mysql,34
+Hyderabad,prometheus,61
+Delhi-NCR,bash,54
+Delhi-NCR,backup and recovery,59
+Delhi-NCR,performance tuning,63
+Delhi-NCR,shell scripting,24
+Bengaluru,python,766
+Bengaluru,rest api,435
+Bengaluru,kotlin,123
+Bengaluru,typescript,188
+Bengaluru,redux,92
+Bengaluru,responsive design,87
+Bengaluru,microservices,87
+Bengaluru,mongodb,211
+Bengaluru,webpack,82
+Bengaluru,express,86
+Bengaluru,django,80
+Bengaluru,power bi,197
+Bengaluru,statistics,416
+Bengaluru,kafka,101
+Bengaluru,pandas,211
+Bengaluru,nlp,88
+Bengaluru,feature engineering,79
+Hyderabad,sql,914
+Hyderabad,sqlite,43
+Hyderabad,swift,43
+Hyderabad,figma,67
+Delhi-NCR,python,526
+Delhi-NCR,html,126
+Delhi-NCR,react,265
+Delhi-NCR,mongodb,115
+Delhi-NCR,postgresql,141
+Delhi-NCR,android,90
+Delhi-NCR,redux,72
+Pune,javascript,258
+Pune,postgresql,130
+Pune,django,60
+Pune,android,82
+Pune,css,129
+Pune,redux,56
+Hyderabad,spark,202
+Hyderabad,hadoop,138
+Hyderabad,hive,64
+Hyderabad,machine learning,154
+Hyderabad,pandas,159
+Hyderabad,scikit-learn,60
+Hyderabad,tableau,64
+Hyderabad,mapreduce,52
+Remote,react,221
+Remote,node.js,106
+Remote,agile,327
+Remote,python,401
+Remote,postgresql,109
+Remote,android,70
+Remote,flutter,31
+Remote,sqlite,24
+Remote,django,49
+Remote,redux,47
+Remote,figma,45
+Remote,kubernetes,147
+Remote,firebase,29
+Delhi-NCR,pandas,140
+Delhi-NCR,deep learning,67
+Delhi-NCR,excel,130
+Delhi-NCR,hive,56
+Delhi-NCR,airflow,58
+Delhi-NCR,tableau,57
+Mumbai,rest api,246
+Mumbai,redis,58
+Mumbai,typescript,77
+Mumbai,mongodb,86
+Pune,spark,163
+Pune,kafka,56
+Pune,power bi,127
+Pune,etl,110
+Pune,data warehousing,54
+Chennai,javascript,188
+Chennai,responsive design,35
+Chennai,webpack,43
+Chennai,agile,245
+Chennai,java,149
+Chennai,microservices,44
+Remote,statistics,214
+Remote,hive,53
+Remote,aws,144
+Remote,tableau,45
+Remote,scikit-learn,49
+Mumbai,hadoop,118
+Mumbai,data warehousing,48
+Mumbai,parquet,49
+Mumbai,tableau,33
+Mumbai,deep learning,38
+Mumbai,nlp,46
+Bengaluru,performance tuning,116
+Bengaluru,prometheus,80
+Bengaluru,terraform,83
+Chennai,pandas,86
+Chennai,aws,112
+Hyderabad,bash,65
+Hyderabad,query optimization,31
+Delhi-NCR,ci/cd,132
+Delhi-NCR,prometheus,46
+Delhi-NCR,ansible,56
+Hyderabad,vulnerability assessment,34
+Jaipur,css,42
+Jaipur,react,86
+Jaipur,redux,22
+Jaipur,agile,103
+Jaipur,problem solving,97
+Jaipur,redis,22
+Jaipur,sqlite,8
+Jaipur,mongodb,38
+Jaipur,swift,9
+Jaipur,responsive design,20
+Jaipur,postgresql,37
+Delhi-NCR,penetration testing,24
+Delhi-NCR,test automation,92
+Delhi-NCR,owasp,32
+Remote,bash,35
+Remote,linux,172
+Remote,ansible,48
+Remote,query optimization,18
+Pune,ci/cd,100
+Pune,jenkins,98
+Pune,backup and recovery,55
+Pune,performance tuning,58
+Pune,mysql,27
+Mumbai,mysql,26
+Mumbai,replication,27
+Mumbai,linux,160
+Mumbai,jenkins,63
+Mumbai,prometheus,35
+Pune,postman,39
+Pune,api testing,35
+Pune,owasp,33
+Remote,penetration testing,29
+Jaipur,machine learning,38
+Jaipur,data visualization,17
+Jaipur,hadoop,44
+Jaipur,airflow,22
+Mumbai,api testing,35
+Mumbai,postman,29
+Mumbai,pytest,31
+Mumbai,network security,51
+Mumbai,firewalls,21
+Mumbai,penetration testing,24
+Chennai,test automation,65
+Chennai,api testing,31
+Chennai,penetration testing,24
+Chennai,performance tuning,47
+Chennai,bash,25
+Chennai,mysql,14
+Jodhpur,sql,121
+Jodhpur,agile,57
+Jodhpur,javascript,42
+Jodhpur,html,24
+Jodhpur,sqlite,5
+Jodhpur,mongodb,20
+Jodhpur,docker,38
+Jodhpur,responsive design,8
+Jodhpur,microservices,7
+Jodhpur,flutter,6
+Jodhpur,figma,15
+Jodhpur,mapreduce,5
+Jodhpur,pandas,19
+Jodhpur,feature engineering,11
+Jodhpur,airflow,9
+Jodhpur,data warehousing,3
+Jodhpur,tensorflow,10
+Jaipur,shell scripting,6
+Jaipur,ansible,14
+Jaipur,bash,19
+Jaipur,query optimization,7
+Jaipur,terraform,14
+Jaipur,network security,26
+Jaipur,penetration testing,7
+Jaipur,owasp,11
+Jaipur,firewalls,12
+Hyderabad,selenium,101
+Hyderabad,postman,49
+Jaipur,sql,246
+Jaipur,javascript,86
+Jaipur,webpack,22
+Jaipur,figma,23
+Jaipur,python,150
+Jaipur,communication,101
+Jaipur,android,20
+Jaipur,typescript,31
+Delhi-NCR,incident response,67
+Delhi-NCR,api testing,40
+Delhi-NCR,vulnerability assessment,28
+Remote,ci/cd,96
+Remote,jenkins,82
+Remote,backup and recovery,56
+Remote,shell scripting,31
+Pune,terraform,48
+Pune,ansible,52
+Mumbai,bash,36
+Pune,siem,62
+Pune,selenium,87
+Remote,selenium,76
+Remote,postman,33
+Remote,cypress,34
+Remote,api testing,29
+Remote,vulnerability assessment,33
+Jaipur,statistics,74
+Jaipur,pandas,38
+Jaipur,spark,68
+Jaipur,tableau,13
+Jaipur,parquet,20
+Jaipur,tensorflow,18
+Jaipur,mapreduce,18
+Mumbai,cypress,33
+Mumbai,incident response,49
+Chennai,pytest,30
+Chennai,incident response,47
+Chennai,vulnerability assessment,26
+Chennai,terraform,25
+Jodhpur,python,69
+Jodhpur,kubernetes,30
+Jodhpur,problem solving,39
+Jodhpur,typescript,19
+Jodhpur,webpack,14
+Jodhpur,firebase,4
+Jodhpur,jetpack compose,7
+Jodhpur,spark,25
+Jodhpur,etl,12
+Jodhpur,parquet,5
+Jodhpur,pytorch,7
+Jodhpur,excel,21
+Jodhpur,statistics,40
+Jaipur,linux,68
+Jaipur,ci/cd,40
+Jaipur,performance tuning,20
+Jaipur,mysql,9
+Jaipur,replication,9
+Jaipur,selenium,22
+Jaipur,api testing,11
+Jaipur,postman,11
+Jodhpur,backup and recovery,13
+Jodhpur,ci/cd,17
+Jodhpur,terraform,10
+Jodhpur,ansible,13
+Jodhpur,bash,9
+Jodhpur,prometheus,9
+Jodhpur,jenkins,14
+Jodhpur,network security,13
+Jodhpur,vulnerability assessment,7
+Jodhpur,selenium,18
+Jodhpur,cypress,10
+Jodhpur,api testing,6
+Jodhpur,firewalls,5
+Hyderabad,incident response,73
+Hyderabad,owasp,34
+Hyderabad,firewalls,30
+Hyderabad,test automation,100
+Hyderabad,cypress,34
+Hyderabad,pytest,42
+Hyderabad,network security,76
+Jaipur,html,45
+Jaipur,firebase,10
+Jaipur,node.js,39
+Delhi-NCR,siem,70
+Delhi-NCR,selenium,87
+Delhi-NCR,cypress,41
+Delhi-NCR,pytest,40
+Pune,prometheus,55
+Pune,replication,23
+Pune,shell scripting,27
+Mumbai,shell scripting,31
+Mumbai,query optimization,25
+Mumbai,ci/cd,83
+Pune,vulnerability assessment,24
+Pune,test automation,89
+Pune,incident response,55
+Remote,test automation,78
+Remote,network security,65
+Remote,incident response,69
+Remote,firewalls,32
+Jaipur,scikit-learn,21
+Jaipur,nlp,18
+Jaipur,pytorch,17
+Jaipur,power bi,36
+Jaipur,etl,51
+Jaipur,hive,25
+Jaipur,kafka,21
+Jaipur,feature engineering,12
+Mumbai,selenium,68
+Mumbai,vulnerability assessment,30
+Chennai,selenium,68
+Chennai,siem,49
+Chennai,cypress,26
+Chennai,ci/cd,70
+Chennai,ansible,33
+Chennai,prometheus,33
+Chennai,backup and recovery,44
+Chennai,replication,16
+Jodhpur,git,124
+Jodhpur,postgresql,20
+Jodhpur,communication,63
+Jodhpur,kotlin,13
+Jodhpur,android,12
+Jodhpur,swift,11
+Jodhpur,react,42
+Jodhpur,redux,9
+Jodhpur,hadoop,17
+Jodhpur,aws,31
+Jodhpur,data visualization,11
+Jodhpur,dashboards,9
+Jodhpur,scikit-learn,7
+Jodhpur,nlp,6
+Jaipur,backup and recovery,18
+Jaipur,prometheus,19
+Jaipur,vulnerability assessment,10
+Jaipur,test automation,24
+Jaipur,cypress,7
+Jaipur,pytest,16
+Jodhpur,mysql,4
+Jodhpur,linux,38
+Jodhpur,siem,11
+Jodhpur,owasp,6
+Hyderabad,siem,78
+Hyderabad,penetration testing,33
+Hyderabad,api testing,42
+Jaipur,rest api,73
+Jaipur,git,248
+Jaipur,microservices,18
+Jaipur,django,20
+Jaipur,docker,75
+Jaipur,kubernetes,53
+Jaipur,kotlin,20
+Jaipur,java,57
+Jaipur,express,20
+Jaipur,flutter,9
+Jaipur,jetpack compose,10
+Delhi-NCR,network security,71
+Delhi-NCR,firewalls,25
+Delhi-NCR,postman,39
+Remote,terraform,43
+Remote,prometheus,39
+Remote,performance tuning,50
+Remote,mysql,23
+Remote,replication,20
+Pune,linux,190
+Pune,bash,48
+Pune,query optimization,26
+Mumbai,backup and recovery,59
+Mumbai,performance tuning,60
+Mumbai,terraform,32
+Mumbai,ansible,36
+Pune,network security,59
+Pune,firewalls,24
+Pune,pytest,39
+Pune,cypress,37
+Pune,penetration testing,30
+Remote,pytest,39
+Remote,siem,71
+Remote,owasp,31
+Jaipur,excel,37
+Jaipur,aws,66
+Jaipur,deep learning,18
+Jaipur,data warehousing,23
+Jaipur,dashboards,15
+Mumbai,test automation,68
+Mumbai,owasp,23
+Mumbai,siem,47
+Chennai,postman,37
+Chennai,network security,57
+Chennai,linux,139
+Chennai,owasp,24
+Chennai,firewalls,25
+Chennai,jenkins,49
+Chennai,shell scripting,18
+Chennai,query optimization,20
+Jodhpur,rest api,34
+Jodhpur,java,37
+Jodhpur,css,22
+Jodhpur,node.js,20
+Jodhpur,redis,7
+Jodhpur,django,5
+Jodhpur,express,10
+Jodhpur,hive,8
+Jodhpur,machine learning,21
+Jodhpur,deep learning,10
+Jodhpur,power bi,23
+Jodhpur,kafka,6
+Jodhpur,tableau,8
+Jaipur,jenkins,31
+Jaipur,siem,26
+Jaipur,incident response,23
+Jodhpur,performance tuning,14
+Jodhpur,query optimization,8
+Jodhpur,replication,9
+Jodhpur,shell scripting,8
+Jodhpur,test automation,18
+Jodhpur,pytest,9
+Jodhpur,incident response,11
+Jodhpur,penetration testing,7
+Jodhpur,postman,11

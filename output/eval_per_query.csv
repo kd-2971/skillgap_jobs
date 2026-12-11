@@ -1,0 +1,109 @@
+system,query,family,n_results,P@5,P@10,P@20,AP
+Substring baseline,ml engineer,data_scientist,703,1.0,1.0,1.0,0.2612538183788828
+Substring baseline,ai engineer,data_scientist,1884,0.8,0.9,0.7,0.21847565913978392
+Substring baseline,data scientist python,data_scientist,325,0.6,0.8,0.85,0.23315131931424515
+Substring baseline,applied scientist,data_scientist,275,1.0,1.0,1.0,0.18468468468468469
+Substring baseline,etl developer,data_engineer,361,1.0,1.0,1.0,0.2685027919216459
+Substring baseline,big data engineer spark,data_engineer,199,1.0,1.0,1.0,0.18059980062415376
+Substring baseline,analytics engineer,data_engineer,935,0.6,0.4,0.55,0.16149343850645112
+Substring baseline,hadoop hive pipelines,data_engineer,337,1.0,1.0,1.0,0.3091743119266055
+Substring baseline,reporting analyst,data_analyst,697,1.0,1.0,1.0,0.6278132443656619
+Substring baseline,bi analyst power bi,data_analyst,942,1.0,1.0,1.0,0.8802467105252484
+Substring baseline,business analyst sql,data_analyst,843,1.0,1.0,1.0,0.7609925194186331
+Substring baseline,insights analyst,data_analyst,284,1.0,0.8,0.85,0.19603273606030594
+Substring baseline,api developer,backend,1967,1.0,1.0,1.0,0.4035310873406984
+Substring baseline,server side developer,backend,304,1.0,1.0,1.0,0.19732441471571907
+Substring baseline,backend engineer rest api,backend,248,1.0,1.0,1.0,0.1984852557724858
+Substring baseline,ui developer,frontend,2489,1.0,1.0,1.0,0.3286514354644977
+Substring baseline,react developer,frontend,1595,1.0,1.0,0.95,0.4952083184033076
+Substring baseline,web developer css,frontend,427,1.0,1.0,1.0,0.4133591481122943
+Substring baseline,mern developer,fullstack,259,1.0,1.0,1.0,0.18744861350513795
+Substring baseline,full stack engineer,fullstack,404,1.0,1.0,1.0,0.2652535154277378
+Substring baseline,web application developer,fullstack,272,0.8,0.9,0.9,0.19059296925803532
+Substring baseline,sre,devops,246,1.0,1.0,1.0,0.1833508956796628
+Substring baseline,cloud engineer kubernetes,devops,508,1.0,1.0,1.0,0.4819231114282035
+Substring baseline,platform engineer,devops,931,0.6,0.6,0.7,0.32757413308610595
+Substring baseline,dba,dba,326,1.0,1.0,1.0,0.3740875912408759
+Substring baseline,database administrator postgres,dba,182,1.0,1.0,1.0,0.32455859949127375
+Substring baseline,database engineer,dba,747,1.0,1.0,1.0,0.2669702946502851
+Substring baseline,android developer,mobile,581,1.0,1.0,1.0,0.740709902821913
+Substring baseline,flutter developer,mobile,382,1.0,1.0,1.0,0.45372480191656156
+Substring baseline,mobile engineer,mobile,599,0.8,0.9,0.95,0.21105417255629405
+Substring baseline,sdet,qa,203,1.0,1.0,1.0,0.17902813299232737
+Substring baseline,automation tester,qa,197,1.0,1.0,1.0,0.18542199488491048
+Substring baseline,quality analyst selenium,qa,140,1.0,1.0,1.0,0.17902813299232737
+Substring baseline,soc analyst,security,206,1.0,0.8,0.85,0.19125461330951665
+Substring baseline,infosec analyst,security,187,1.0,0.9,0.95,0.20655248000200765
+Substring baseline,security engineer siem,security,383,1.0,1.0,1.0,0.6827094474153298
+BM25,ml engineer,data_scientist,4995,1.0,1.0,1.0,0.4148706305441547
+BM25,ai engineer,data_scientist,4935,1.0,1.0,1.0,0.27636188838430836
+BM25,data scientist python,data_scientist,4656,1.0,1.0,1.0,0.4644862054885565
+BM25,applied scientist,data_scientist,563,1.0,1.0,1.0,0.3505125300125558
+BM25,etl developer,data_engineer,4565,1.0,1.0,1.0,0.8453427502549012
+BM25,big data engineer spark,data_engineer,6171,1.0,1.0,1.0,0.8762641653249604
+BM25,analytics engineer,data_engineer,5666,1.0,1.0,1.0,0.32290764084162743
+BM25,hadoop hive pipelines,data_engineer,1480,1.0,1.0,1.0,0.9827959037657912
+BM25,reporting analyst,data_analyst,2579,1.0,1.0,1.0,0.862257916022337
+BM25,bi analyst power bi,data_analyst,3141,1.0,1.0,1.0,0.9801772388139034
+BM25,business analyst sql,data_analyst,6892,1.0,1.0,1.0,0.9156223734949348
+BM25,insights analyst,data_analyst,2579,1.0,1.0,1.0,0.7654177257739929
+BM25,api developer,backend,5093,1.0,1.0,1.0,0.550218072848854
+BM25,server side developer,backend,4125,1.0,1.0,1.0,0.30615158844289947
+BM25,backend engineer rest api,backend,6747,1.0,1.0,1.0,0.7951477662934264
+BM25,ui developer,frontend,3869,1.0,1.0,1.0,0.4546525794257044
+BM25,react developer,frontend,4217,1.0,1.0,1.0,0.585110277006266
+BM25,web developer css,frontend,4477,1.0,1.0,1.0,0.6667749630010522
+BM25,mern developer,fullstack,3869,1.0,1.0,1.0,0.42676389624981514
+BM25,full stack engineer,fullstack,5345,1.0,1.0,1.0,0.5631673802705413
+BM25,web application developer,fullstack,4562,1.0,1.0,1.0,0.3191658734628346
+BM25,sre,devops,246,1.0,1.0,1.0,0.1833508956796628
+BM25,cloud engineer kubernetes,devops,5975,1.0,1.0,1.0,0.7876206790942027
+BM25,platform engineer,devops,5128,1.0,1.0,1.0,0.496433061043704
+BM25,dba,dba,326,1.0,1.0,1.0,0.3740875912408759
+BM25,database administrator postgres,dba,1861,1.0,1.0,1.0,0.6545336466616818
+BM25,database engineer,dba,5907,1.0,1.0,1.0,0.5262811423629637
+BM25,android developer,mobile,3983,1.0,1.0,1.0,0.8362645557688959
+BM25,flutter developer,mobile,3913,1.0,1.0,1.0,0.5549070867593955
+BM25,mobile engineer,mobile,5549,1.0,1.0,1.0,0.4541574396376741
+BM25,sdet,qa,203,1.0,1.0,1.0,0.17902813299232737
+BM25,automation tester,qa,779,1.0,1.0,1.0,0.8383740646604033
+BM25,quality analyst selenium,qa,3113,1.0,1.0,1.0,0.8026351461476855
+BM25,soc analyst,security,2579,1.0,1.0,1.0,0.3229375102068809
+BM25,infosec analyst,security,2579,1.0,1.0,1.0,0.3194062058169801
+BM25,security engineer siem,security,5236,1.0,1.0,1.0,0.9611115149880107
+BM25 + synonyms,ml engineer,data_scientist,5376,1.0,1.0,1.0,0.9639600419588653
+BM25 + synonyms,ai engineer,data_scientist,5376,1.0,1.0,1.0,0.9238961087677894
+BM25 + synonyms,data scientist python,data_scientist,4843,1.0,1.0,1.0,0.938619915002958
+BM25 + synonyms,applied scientist,data_scientist,1434,1.0,1.0,1.0,0.9382347062084595
+BM25 + synonyms,etl developer,data_engineer,5165,1.0,1.0,1.0,0.9699061257949583
+BM25 + synonyms,big data engineer spark,data_engineer,6200,1.0,1.0,1.0,0.9444383914675097
+BM25 + synonyms,analytics engineer,data_engineer,5954,1.0,1.0,1.0,0.888885068649102
+BM25 + synonyms,hadoop hive pipelines,data_engineer,1480,1.0,1.0,1.0,0.9827959037657912
+BM25 + synonyms,reporting analyst,data_analyst,2579,1.0,1.0,1.0,0.9759316222891218
+BM25 + synonyms,bi analyst power bi,data_analyst,3141,1.0,1.0,1.0,0.9939956166460182
+BM25 + synonyms,business analyst sql,data_analyst,6892,1.0,1.0,1.0,0.9958191539300825
+BM25 + synonyms,insights analyst,data_analyst,2579,1.0,1.0,1.0,0.8992307478167293
+BM25 + synonyms,api developer,backend,5144,1.0,1.0,1.0,0.9783922730081414
+BM25 + synonyms,server side developer,backend,4686,1.0,1.0,1.0,0.9040587969568042
+BM25 + synonyms,backend engineer rest api,backend,6788,1.0,1.0,1.0,0.983318104562909
+BM25 + synonyms,ui developer,frontend,4109,1.0,1.0,1.0,0.9208560311939128
+BM25 + synonyms,react developer,frontend,4284,1.0,1.0,1.0,0.972651158540824
+BM25 + synonyms,web developer css,frontend,4543,1.0,1.0,1.0,0.984077587725755
+BM25 + synonyms,mern developer,fullstack,4100,1.0,1.0,1.0,0.9168405431783386
+BM25 + synonyms,full stack engineer,fullstack,5765,1.0,1.0,1.0,0.9637021678773323
+BM25 + synonyms,web application developer,fullstack,4790,1.0,1.0,1.0,0.7845418636160799
+BM25 + synonyms,sre,devops,1564,1.0,1.0,1.0,0.9318882978023004
+BM25 + synonyms,cloud engineer kubernetes,devops,6019,1.0,1.0,1.0,0.9842932992909239
+BM25 + synonyms,platform engineer,devops,5246,0.0,0.0,0.45,0.7458010823008081
+BM25 + synonyms,dba,dba,1142,1.0,1.0,1.0,0.9345519955542128
+BM25 + synonyms,database administrator postgres,dba,2465,1.0,1.0,1.0,0.9386362921968777
+BM25 + synonyms,database engineer,dba,6045,1.0,1.0,1.0,0.9519092435940709
+BM25 + synonyms,android developer,mobile,4276,1.0,1.0,1.0,0.9893384578052062
+BM25 + synonyms,flutter developer,mobile,4276,1.0,1.0,1.0,0.9511283860934019
+BM25 + synonyms,mobile engineer,mobile,5828,1.0,1.0,1.0,0.8712572303191087
+BM25 + synonyms,sdet,qa,1087,1.0,1.0,1.0,0.998890178214638
+BM25 + synonyms,automation tester,qa,1087,1.0,1.0,1.0,0.9041728339892134
+BM25 + synonyms,quality analyst selenium,qa,3343,1.0,1.0,1.0,0.8917208528689746
+BM25 + synonyms,soc analyst,security,2880,1.0,1.0,1.0,0.8167028819284349
+BM25 + synonyms,infosec analyst,security,2880,1.0,1.0,1.0,0.8261060588093725
+BM25 + synonyms,security engineer siem,security,5356,1.0,1.0,1.0,0.9939408540882374

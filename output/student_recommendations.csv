@@ -1,0 +1,11 @@
+job_id,title,company,location,min_exp,skills,matched,missing,match_score,bm25,final_score
+996,Applied Scientist,Kitebyte Cloud,Remote,0,"python, sql, pandas, machine learning","python, sql, pandas, machine learning",,100.0,24.584,0.8255
+1655,Data Scientist,Quanta Cloud,Pune,0,"python, machine learning, sql, pandas, deep learning, feature engineering","python, machine learning, sql, pandas","deep learning, feature engineering",66.7,32.165,0.7939
+1285,Applied Scientist,Nexora Analytics,Remote,0,"machine learning, statistics, sql, pandas","machine learning, sql, pandas",statistics,75.0,29.432,0.7923
+5279,Applied Scientist,Brightloom Software,Pune,1,"python, machine learning, statistics, sql, pandas, pytorch, git","python, machine learning, sql, pandas, git","statistics, pytorch",71.4,29.611,0.7817
+7199,Machine Learning Engineer,Nexora Technologies,Remote,2,"python, machine learning, statistics, sql, pandas, git","python, machine learning, sql, pandas, git",statistics,83.3,26.686,0.7666
+4097,Applied Scientist,Quanta Labs,Pune,0,"python, machine learning, sql, pandas, spark, feature engineering","python, machine learning, sql, pandas","spark, feature engineering",66.7,29.441,0.7634
+9923,Data Scientist,Quanta Systems,Pune,0,"python, machine learning, statistics, sql, pandas, tensorflow","python, machine learning, sql, pandas","statistics, tensorflow",66.7,28.891,0.7572
+151,Data Scientist,Quanta Systems,Pune,0,"python, machine learning, sql, pandas, scikit-learn, deep learning, spark, git","python, machine learning, sql, pandas, git","scikit-learn, deep learning, spark",62.5,29.928,0.7541
+5674,Data Scientist,Ironleaf Analytics,Pune,1,"python, machine learning, statistics, sql, pandas, scikit-learn","python, machine learning, sql, pandas","statistics, scikit-learn",66.7,28.535,0.7532
+969,Data Scientist,BlueLattice Cloud,Remote,5,"python, machine learning, statistics, pandas, git, problem solving","python, machine learning, pandas, git","statistics, problem solving",66.7,34.457,0.7396
